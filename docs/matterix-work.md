@@ -5,8 +5,9 @@ A record of what I built at [Matterix](https://www.matterix.no), an online schoo
 **Status:** the new web and mobile apps are built and run in a test environment. They are not live for users yet. The
 current site stays in place until the new web app replaces it.
 
-**How it was built:** I direct AI coding agents under written rules. I make the decisions, approve plans before work
-starts, review the results and answer for what ships.
+**How it was built:** with Claude Code, which I have used for a year. I did not leave it to work alone, and this is not vibe
+coding. I made the decisions, approved plans before work started, read the code behind it, corrected its mistakes and
+changed what I wanted done differently.
 
 **What is not mine:** the backend, the visual identity library and BigBlueButton itself. Colleagues also contributed to
 the web app's layout and to the first React 19 version of the recording player.

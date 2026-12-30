@@ -82,9 +82,9 @@ export const principles = [
       "A rule nobody checks is forgotten. Structure, types, tests and size limits run before anything is saved.",
   },
   {
-    title: "Direct AI, own the result",
+    title: "Claude Code, with me reading the code",
     description:
-      "I work with AI coding agents under written rules. I make the decisions, review the work and answer for what ships.",
+      "I have a year of experience with Claude Code. This is not vibe coding: I make the decisions, read the code it writes, correct its mistakes and change what I would do differently.",
   },
   {
     title: "Say what is not done",
@@ -99,7 +99,7 @@ export const skillGroups = [
   { title: "Real time and media", skills: ["SignalR", "WebSockets", "BigBlueButton", "LiveKit", "MediaRecorder", "Canvas"] },
   { title: "Backend and data", skills: ["Node.js", "Express", "REST APIs", "OpenAPI", "Supabase", "PostgreSQL"] },
   { title: "Payments", skills: ["Stripe", "3-D Secure", "Vipps", "Invoicing flows"] },
-  { title: "Quality and delivery", skills: ["Vitest", "Jest", "Playwright", "GitHub Actions", "pnpm", "Docker", "Vercel", "Cloudflare"] },
+  { title: "Quality and delivery", skills: ["Vitest", "Jest", "Playwright", "GitHub Actions", "Claude Code", "pnpm", "Docker", "Vercel", "Cloudflare"] },
   { title: "Across everything", skills: ["Clean architecture", "Design systems", "Accessibility", "Right-to-left layouts", "Localisation", "Server rendering"] },
 ];
 
